@@ -1,0 +1,469 @@
+
+/*** VSCodeEDU preview fix 
+
+  Purpose:
+  - Fix VSCodeEDU issue that causes a white border to show around
+    the preview window
+
+  When To Modify:
+  - If you change the background color of your webpage, you may need to update this rule too.
+***/
+html {
+    background-color: var(--bg-color);
+}
+
+/*** body ***
+  
+  Purpose:
+  - Add style rules for the body of your webpage
+  - This is useful if you want a rule to apply to EVERYTHING on your page
+    - (Tip: You can always override these rules later in the stylesheet)
+
+  When To Modify:
+  - [ ] Project 3 (REQUIRED FEATURE) 
+  - [ ] Any time after
+***/
+
+body {
+    background-color: var(--bg-color);
+    font-size: 16px;
+    color: var(--text-color);
+    font-family: Tahoma, sans-serif;
+
+    /* Use the variables here */
+    margin: var(--body-margin);
+    padding-top: var(--body-padding-top);
+    
+    /* Smooth transition so the jump isn't jarring */
+    transition: margin 0.3s ease, padding-top 0.3s ease, background-color 0.3s ease;
+}
+
+/*** Text ***
+  
+  Purpose: 
+  - Add style rules for headings (h1-6),
+    paragraphs (p), links (a), and buttons
+
+  When To Modify:
+  - [X] Project 3 (REQUIRED FEATURE) 
+  - [ ] Any time after
+***/
+
+h1 {
+  background-color: #D2CFF5;
+  font-size: 48px;
+  font-weight: bold;
+  font-family: 'Courier New', Courier, monospace;
+
+  padding: 10px 20px;     /* space inside the background */
+  border-radius: 15px;    /* makes soft corners */
+  display: inline-block;  /* makes background wrap tightly around text */
+}
+
+h2 {
+  font-size: 24px;
+  font-weight: bold;
+  font-family: 'Courier New', Courier, monospace;
+  text-align: left;   
+}
+
+h3 {
+  font-size: 18px;
+  font-weight: bold;
+  font-family: 'Courier New', Courier, monospace;
+  text-align: left; 
+}
+
+h4 {
+  font-size: 18px;
+  font-weight: bold;
+  font-family: 'Courier New', Courier, monospace; 
+  text-align: left;
+}
+
+p {
+  font-size: 14px;
+  font-family: 'Courier New', Courier, monospace;
+  color: black;
+  font-weight: bold;
+  text-align: left;
+  font-weight: bold;
+}
+
+a,
+a * {
+    
+}
+
+button {
+    /* Example Style, replace with your own! */
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    background-color: orchid;   /* button color */
+    color: white;               /* text color */
+    border: none;               /* hides the default border */
+    padding: 5px 12px;          /* space between button's text and edge */
+    border-radius: 5px;         /* curved edges instead of square */
+    cursor: pointer;            /* makes the cursor change when over button */
+}
+
+button:hover {
+    /* Make the button look different when the user hovers over it */
+    transform: scale(1.1);
+    background-color: darkblue;
+}
+
+button:active {
+  
+}
+/*** header ***
+  
+  Purpose:transform: translateY(2px);
+  - Add style rules for your website's header section
+
+  When To Modify:
+  - [X] Project 3 (REQUIRED FEATURE) 
+  - [X] Project 4 (REQUIRED FEATURE) 
+  - [ ] Any time after
+***/
+
+.header-container { /* Example A: This styles elements with class="header" */
+  display: flex;
+  align-items: center;   /* vertically centers image + text */
+  justify-content: flex-start; /* left aligns everything */
+  gap: 40px;  /* space between image and text */
+  padding-top: 50px;
+  margin-bottom: 20px;
+}
+
+.header-item:nth-of-type(1) {
+}
+
+.header-item:nth-of-type(2){
+  background-size: cover;
+}
+
+#header-img {
+  max-width: 300px;
+  height: 200px;
+  margin-left: 10px;
+} 
+
+.header-button {
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    background-color: orchid;   
+    color: white;               
+    border: none;               
+    padding: 5px 12px;         
+    border-radius: 5px;         
+    cursor: pointer;   
+    margin-right: 10px;
+    margin-top: 10px;
+}
+
+/*** footer ***
+  
+  Purpose:
+  - Add style rules for your website's footer section
+
+  When To Modify:
+  - [ ] Project 3 (STRETCH FEATURE) 
+  - [ ] Any time after
+***/
+
+
+/*** Navbar [PLACEHOLDER] [ADDED IN UNIT 4] ***/
+
+/*** About Section ***
+  
+  Purpose:
+  - Add style rules for your website's About section
+
+  When To Modify:
+  - [ ] Project 3 (OPTIONAL)
+  - [ ] Project 4 (STRETCH FEATURE) 
+  - [ ] Any time after
+***/
+.navbar {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    z-index: 1000;
+    background-color: #8b70da;
+    border-top: 5px solid #482f95;
+    border-bottom: 5px solid #482f95;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    background-color: var(--bg-color);
+    color: var(--text-color);
+    transition: all 0.3s ease;
+
+}
+
+.navbar ul {
+    list-style: none;
+    margin: 0;
+    padding: 2px 2px;
+}
+
+.navbar ul li {
+    float: left;
+    margin: 2px 10px;
+}
+
+.navbar ul li a {
+    display: block;
+    text-decoration: none;
+    color: black;
+    padding: 5px 12px; 
+    border-radius: 5px;
+}
+
+.navbar ul li a:hover {
+    color:white;
+    background-color: mediumvioletred;
+}
+
+/*** Schedule Section ***
+  
+  Purpose:
+  - Add style rules for your website's Schedule section
+
+  When To Modify:
+  - [ ] Project 3 (OPTIONAL)
+  - [ ] Project 4 (STRETCH FEATURE) 
+  - [ ] Any time after
+***/
+
+
+/*** Links Section ***
+  
+  Purpose:
+  - Add style rules for your website's Links section
+
+  When To Modify:
+  - [X] Project 3 (OPTIONAL)
+  - [ ] Project 4 (STRETCH FEATURE) 
+  - [ ] Any time after
+***/
+a:link {
+    color: blue;
+    text-decoration: none;
+}
+
+a:visited {
+    color: purple;
+}
+
+a:hover {
+    color: red;
+    text-decoration: underline;
+}
+
+a:active {
+    color: orange;
+}
+
+/*** RSVP Section ***
+  
+  Purpose:
+  - Add style rules for your website's RSVP form
+
+  When To Modify:
+  - [X] Project 6 (REQUIRED FEATURE)
+  - [X] Project 7 (REQUIRED FEATURE)
+  - [ ] Any time after
+***/
+
+.rsvp-container {
+  display: flex;
+  flex-direction: row;
+  gap: 20px;
+  width: 100%;
+  padding-bottom: 50px;
+}
+
+/* Add other rsvp-related selectors here */
+
+.rsvp-para {
+  width: 55%;
+  padding-right: 10px;
+}
+.rsvp-participants {
+  width: 45%;
+  padding-right: 10px;
+}
+
+.error {
+  border-style: solid;
+  border-width: 2px;
+
+  /* Set border-color and background */
+  border-color: red;
+  background: pink;
+}
+
+/*** Animations  ***
+  
+  Purpose:
+  - Add style rules to enable scroll animations for your website
+
+  When To Modify:
+  - [ ] Project 8 (REQUIRED FEATURE)
+  - [ ] Any time after
+***/
+
+.revealable {
+--reveal-distance: 80px; /* Increased for a more dramatic effect */
+  opacity: 0;
+  transform: translateY(var(--reveal-distance));
+  transition: all 1.2s cubic-bezier(0.17, 0.55, 0.55, 1); /* Smoother "out-back" timing */
+  will-change: opacity, transform; /* Helps browser performance */
+}
+
+.active {
+ opacity: 1;
+ transform: translateY(0px);
+ visibility: visible;
+}
+
+/*** Success Modal [PLACEHOLDER] [ADDED IN UNIT 9] ***/
+/*** Success Modal  ***
+  
+  Purpose:
+  - Add style rules to your website's pop-up modal, which appears
+    when a user successfully submits the RSVP form
+
+  When To Modify:
+  - [X] Project 9 (REQUIRED FEATURE)
+  - [ ] Any time after
+***/
+
+.modal {
+  display: none;   /* modal should be hidden by default*/
+  position: fixed; /* modal cannot move around the screen */
+  z-index: 2;      /* modal appears above other elements */ 
+  
+  /* TODO: Make the modal fill the entire screen */
+  left: 0;
+  top: 0;
+  width: 100%;
+  height: 100%;
+
+  /* Add a semi-transparent background to shadow non-modal elements*/
+  background-color: rgba(0,0,0,0.4); /* 40% opacity black */
+
+  /* Flexbox settings for modal */
+  /* These won't apply until we update "display:" from "hidden" to "flex" in our JS */
+  flex-direction: column; 
+  align-items: center;
+  justify-content: center;
+}
+
+.modal-container {
+    /* Change modal size and spacing here */
+    padding: 50px;
+    width: 55%;
+    border-radius: 15px;
+
+    /* Customize modal style here */
+    background-color: lightsteelblue;
+    color: black;
+    text-align: center;
+    font-size: 1rem;
+    font-family: monospace;
+
+    /* Optional: Use flexbox to customize .modal-item layout */
+    display: flex;
+
+}
+
+.modal-item {
+    /* Optional: Style individual elements within the modal */
+    padding: 10px 15px;
+    margin-left: 50px;
+}
+
+:root {
+    background-color: var(--bg-color);
+    
+    /* Spacing Variables */
+    --body-margin: 60px;
+    --body-padding-top: 100px;
+}
+
+/* Default dark mode style */
+.dark-mode {
+    --bg-color: var(--bg-color-dark-mode);
+    --text-color: var(--text-color-dark-mode);
+
+    --body-margin: 20px; 
+    --body-padding-top: 100px;
+}
+
+/* Example: Different dark mode style for h1 */
+.dark-mode h1 {
+    background-color: var(--accent-color-dark);
+    color: white;
+}
+
+/* Example: Different dark mode style for visited links */
+
+.dark-mode .navbar {
+    background-color: var(--accent-color-darkest);
+    border-top: 5px solid var(--accent-color-medium);
+    border-bottom: 5px solid var(--accent-color-medium);
+}
+
+.dark-mode button {
+    background-color: var(--accent-color-dark);
+    color: white;
+}
+
+.dark-mode a:link { color: #7aa2ff; }
+.dark-mode a:visited { color: #c792ea; }
+.dark-mode a:hover { color: #28eb76; }
+
+.theme-toggle {
+    background-color: black;
+    color: white;
+    border-radius: 6px;
+    padding: 6px 14px;
+    border: none;
+    cursor: pointer;
+}
+
+.theme-toggle:hover {
+    background-color: #333;
+}
+
+/*** Custom Colors (OPTIONAL) ***
+  
+  Purpose:
+  - Use CSS variables to define custom colors for your website
+  - To get you started, we've provided the color scheme used in our example site.
+  - To reference a color variable in your css, use var(--variable-name) in place of a color value
+
+  When To Modify:
+  - [ ] Any time (OPTIONAL)
+***/
+
+:root {
+    /* Light Mode */
+    --bg-color: #a6a0cf;
+    --text-color: #231942;
+
+    /* Dark Mode */
+    --bg-color-dark-mode: #3e3377;
+    --text-color-dark-mode: #fff;
+
+    /* Accent Colors */
+    --accent-color-light: #d2cff5;
+    --accent-color-medium: #684fb5;
+    --accent-color-dark: #482f95;
+    --accent-color-darkest: #231942;
+    --accent-color-green: #28eb76;
+
+    /* Error Colors */
+    --error-color: #f8bbd0;
+    --error-color-border: #e63946;
+}
